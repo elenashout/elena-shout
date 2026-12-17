@@ -3,158 +3,308 @@ import LocalePage from '../../layouts/LocalePage.astro';
 ---
 
 <LocalePage locale="ru">
-	<main>
-		<section class="hero" id="top">
-			<div class="hero-image" role="img" aria-label="Портрет Елены Шаут"></div>
-			<header class="site-header">
-				<a class="wordmark" href="#top">ЕЛЕНА ШАУТ<span> / КОНСАЛТИНГ</span></a>
-				<nav aria-label="Основная навигация">
-					<a href="#about">Обо мне</a>
-					<a href="#directions">Направления</a>
-					<a href="#cases">Результаты</a>
-					<a href="#services">Услуги</a>
-					<a href="#contacts">Контакты</a>
-				</nav>
-				<a class="header-cta" href="#contacts">Обсудить задачу <span>↗</span></a>
-			</header>
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-photo" role="img" aria-label="Портрет Елены Шаут"></div>
+      <header class="header">
+        <a class="brand" href="#top">ЕЛЕНА ШАУТ</a>
+        <nav aria-label="Основная навигация">
+          <a href="#about">Обо мне</a>
+          <a href="#services">Услуги</a>
+          <a href="#contacts">Контакты</a>
+          <a href="/en/">EN</a>
+        </nav>
+      </header>
+      <div class="hero-content">
+        <p class="eyebrow">ПРАКТИЧЕСКИЙ ОПЫТ · ЛЮДИ · РЕЗУЛЬТАТ</p>
+        <h1>МЕНЬШЕ СЛОВ<br><span>+ БОЛЬШЕ ДЕЙСТВИЙ</span><br><em>= РЕАЛЬНЫЕ<br>РЕЗУЛЬТАТЫ</em></h1>
+        <p class="hero-intro">Помогаю людям решать личные и профессиональные задачи, а бизнесу — развиваться через людей. Нахожу точки роста, помогаю увидеть возможности и превращать идеи в конкретные действия.</p>
+        <a class="button button-light" href="#contacts">ОБСУДИТЬ МОЮ ЗАДАЧУ <span>↗</span></a>
+      </div>
+      <span class="hero-index">ЕЛЕНА ШАУТ / 2026</span>
+    </section>
 
-			<div class="hero-content">
-				<p class="eyebrow light">НЕЗАВИСИМЫЙ КОНСУЛЬТАНТ · 20+ ЛЕТ ОПЫТА</p>
-				<h1>МЕНЬШЕ СЛОВ<br><span>+ БОЛЬШЕ ДЕЙСТВИЙ</span><br><em>= РЕАЛЬНЫЕ<br>РЕЗУЛЬТАТЫ</em></h1>
-				<div class="hero-bottom">
-					<p>Помогаю людям и предпринимателям решать сложные задачи, преодолевать препятствия и быстрее достигать желаемых результатов.</p>
-					<a class="hero-button" href="#contacts">ОБСУДИТЬ СВОЮ ЗАДАЧУ <span>↗</span></a>
-				</div>
-			</div>
-			<div class="hero-index">01 / 09</div>
-		</section>
+    <section class="metrics section">
+      <div class="section-top"><span>01 / ОПЫТ И МАСШТАБ</span><span>ОПЫТ, КОТОРЫЙ РАБОТАЕТ НА ВАШ РЕЗУЛЬТАТ</span></div>
+      <div class="metric-grid">
+        <article class="metric metric-large"><strong>20<span>+</span></strong><p>лет профессионального опыта</p></article>
+        <article class="metric metric-large"><strong>10 000<span>+</span></strong><p>часов тренерской практики</p></article>
+        <article class="metric"><strong>3 000<span>+</span></strong><p>человек обучено очно</p></article>
+        <article class="metric"><strong>120</strong><p>регионов России, СНГ и Восточной Европы</p></article>
+        <article class="metric"><strong>+770 млн</strong><p>финансовый результат проектов</p></article>
+        <article class="metric"><strong>7 лет</strong><p>в собственном бизнесе</p></article>
+      </div>
+      <p class="metrics-note">Опыт работы с федеральными торговыми сетями, промышленными предприятиями и производствами, торговыми компаниями, административными и государственными структурами.</p>
+    </section>
 
-		<section class="numbers section-pad" aria-labelledby="numbers-title">
-			<div class="section-kicker"><span>01 — МАСШТАБ</span><span>ОПЫТ В ЦИФРАХ</span></div>
-			<h2 id="numbers-title">ОПЫТ, КОТОРЫЙ<br><span>РАБОТАЕТ НА РЕЗУЛЬТАТ</span></h2>
-			<div class="number-grid">
-				<div class="number-card"><strong>20<span>+</span></strong><p>лет профессионального опыта</p></div>
-				<div class="number-card"><strong>5 000<span>+</span></strong><p>участников очных и онлайн-программ</p></div>
-				<div class="number-card"><strong>120<span>+</span></strong><p>регионов России, СНГ и Восточной Европы</p></div>
-				<div class="number-card"><strong>770<span>+ млн ₽</span></strong><p>денежный прирост в проектах</p></div>
-				<div class="number-card"><strong>7</strong><p>лет предпринимательского опыта</p></div>
-				<div class="number-card"><strong>20<span>+</span></strong><p>авторских программ обучения и развития</p></div>
-			</div>
-			<p class="numbers-note">Опыт сотрудничества с крупными промышленными предприятиями, федеральными сетями, административными и государственными структурами.</p>
-		</section>
+    <section class="about section dark" id="about">
+      <div class="section-top"><span>02 / МОЙ ПУТЬ</span><span>ПОЛНЫЙ ЦИКЛ. ВСЕ РОЛИ. ОДИН ПРАКТИЧЕСКИЙ ОПЫТ.</span></div>
+      <div class="about-layout">
+        <div>
+          <h2>Я ЗНАЮ ЭТО<br>НЕ ПО <em>УЧЕБНИКАМ.</em></h2>
+          <div class="portrait-slot" aria-label="Место для дополнительной фотографии Елены">
+            <span>ФОТО ЕЛЕНЫ</span><small>PHOTO / ABOUT</small>
+          </div>
+        </div>
+        <div class="about-copy">
+          <p class="lead">Мой профессиональный путь начался с линейных позиций в продажах и клиентском сервисе. Затем я прошла все ступени HR — от подбора персонала до обучения, развития и управления.</p>
+          <p>Следующий этап — собственный бизнес: семь лет предпринимательства, управления командами и ответственности за результат. За это время я прошла через два крупных кризиса и знаю, что значит принимать непростые решения, когда на кону не теория, а реальное дело.</p>
+          <p>Я сама была сотрудником, специалистом, руководителем и собственником. Понимаю, как выглядит одна и та же проблема с разных сторон — и как много зависит от людей, их мотивации, решений и взаимодействия.</p>
+          <p>Всё, в чём я сегодня помогаю другим, я в той или иной форме прожила сама. Я на 1000 процентов практик: ищу решения, которые работают в жизни, а не только на бумаге.</p>
+          <p class="manifesto">Я не смотрю на ваши проблемы сверху. Я знаю, каково это — находиться внутри них.</p>
+        </div>
+      </div>
+    </section>
 
-		<section class="about section-pad" id="about">
-			<div class="section-kicker"><span>02 — ЕЛЕНА ШАУТ</span><span>ОБО МНЕ</span></div>
-			<div class="about-grid">
-				<div><p class="eyebrow">ПРАКТИКА · УПРАВЛЕНИЕ · РАЗВИТИЕ</p><h2>МОЙ ОПЫТ —<br>БОЛЬШЕ, ЧЕМ<br><em>ОДНА ПРОФЕССИЯ.</em></h2></div>
-				<div class="about-copy"><p class="lead">Я соединяю опыт в продажах, HR, обучении, управлении и предпринимательстве, чтобы видеть задачу целиком — от человека и команды до процессов и финансового результата.</p><p>За годы работы я прошла путь от непосредственной работы с клиентами и продаж до построения систем обучения, управления командами и развития собственного бизнеса. Сегодня этот опыт лежит в основе моей консалтинговой практики.</p><a class="text-link" href="#contacts">Обсудить вашу задачу <span>↗</span></a></div>
-			</div>
-			<div class="expertise-tags"><span>ПРОДАЖИ</span><span>HR</span><span>ОБУЧЕНИЕ</span><span>УПРАВЛЕНИЕ</span><span>ПРЕДПРИНИМАТЕЛЬСТВО</span><span>ОПЕРАЦИОННЫЕ ПРОЦЕССЫ</span><span>КОНСАЛТИНГ</span></div>
-		</section>
+    <section class="challenges section">
+      <div class="section-top"><span>03 / ЗАДАЧИ</span><span>ГДЕ БЫ ВЫ СЕЙЧАС НИ ЗАСТРЯЛИ…</span></div>
+      <div class="challenge-grid">
+        <article class="challenge">
+          <span class="index">01</span><h3>ЛИЧНОЕ И<br>САМОРЕАЛИЗАЦИЯ</h3>
+          <ul>
+            <li>Не понимаете, чего хотите от жизни и куда двигаться дальше.</li>
+            <li>Потеряли мотивацию, интерес к привычным делам и ощущение перспективы.</li>
+            <li>Чувствуете, что способны на большее, но не можете раскрыть свой потенциал.</li>
+            <li>Хотите сменить профессию, найти своё призвание или начать всё с нуля.</li>
+            <li>Не можете решиться на перемены, боитесь ошибиться или потерять то, что уже имеете.</li>
+            <li>Столкнулись с кризисом, выгоранием или жизненным тупиком.</li>
+            <li>Не умеете отстаивать свои границы и уверенно заявлять о себе.</li>
+            <li>Повторяете одни и те же сценарии и не понимаете, почему не получается иначе.</li>
+          </ul>
+        </article>
+        <article class="challenge">
+          <span class="index">02</span><h3>КАРЬЕРА И<br>ПРОФЕССИОНАЛЬНОЕ РАЗВИТИЕ</h3>
+          <ul>
+            <li>Не знаете, как перейти на следующий карьерный уровень.</li>
+            <li>Хотите увеличить доход, но не понимаете, за счёт чего это сделать.</li>
+            <li>Не можете найти работу, которая соответствует вашим возможностям.</li>
+            <li>Хотите перейти в новую сферу, но не знаете, как применить прежний опыт.</li>
+            <li>Столкнулись с конфликтами, сложностями в коммуникации или проблемами с руководством.</li>
+            <li>Чувствуете, что переросли свою должность, но не видите следующего шага.</li>
+          </ul>
+        </article>
+        <article class="challenge">
+          <span class="index">03</span><h3>БИЗНЕС И<br>УПРАВЛЕНИЕ</h3>
+          <ul>
+            <li>Запустили бизнес, но не понимаете, как перейти от выживания к развитию.</li>
+            <li>Уперлись в потолок выручки или эффективности.</li>
+            <li>Постоянно тушите пожары и не успеваете заниматься стратегией.</li>
+            <li>Не можете выстроить процессы и распределить ответственность.</li>
+            <li>Сотрудники не проявляют инициативу, а все решения замыкаются на вас.</li>
+            <li>Не получается собрать сильную команду, удержать людей или раскрыть их потенциал.</li>
+            <li>Столкнулись с конфликтами, сопротивлением изменениям или управленческим кризисом.</li>
+            <li>Планируете масштабирование, перестройку бизнеса или запуск нового направления.</li>
+          </ul>
+        </article>
+        <article class="challenge">
+          <span class="index">04</span><h3>ЛЮДИ И<br>ВЗАИМООТНОШЕНИЯ</h3>
+          <ul>
+            <li>Не понимаете, как находить общий язык с разными людьми.</li>
+            <li>Испытываете сложности в переговорах, коммуникации и разрешении конфликтов.</li>
+            <li>Не можете выстроить здоровые отношения в коллективе.</li>
+            <li>Хотите научиться влиять без давления, договариваться и объединять людей.</li>
+            <li>Не знаете, как мотивировать, развивать и поддерживать других.</li>
+            <li>Хотите лучше понимать себя, свои реакции и поведение окружающих.</li>
+          </ul>
+        </article>
+      </div>
+      <div class="challenge-close">
+        <h3>НЕ ЗНАЕТЕ,<br>С ЧЕГО НАЧАТЬ?</h3>
+        <p>Необязательно заранее формулировать проблему или знать правильный вопрос. Можно прийти даже с ощущением, что всё запуталось. Вместе разберёмся, что происходит, найдём главное и определим, куда двигаться дальше.</p>
+        <strong>Я ПОМОГУ ВАМ ПЕРЕЙТИ ОТ НЕОПРЕДЕЛЁННОСТИ К ДЕЙСТВИЯМ.</strong>
+      </div>
+    </section>
 
+    <section class="services section dark" id="services">
+      <div class="section-top"><span>04 / ФОРМАТЫ РАБОТЫ</span><span>КАК Я МОГУ ПОМОЧЬ</span></div>
+      <div class="service">
+        <div class="service-number">01</div>
+        <div class="service-main">
+          <div class="service-heading"><h3>СОС-РАЗБОР</h3><span class="price">15 000 ₽</span></div>
+          <p class="service-lead">3–4 часа интенсивной индивидуальной работы.</p>
+          <p>Когда проблема есть, решение не очевидно, а двигаться дальше нужно уже сейчас. Разберём ситуацию, определим, что мешает, найдём точки роста, рассмотрим варианты и выберем путь.</p>
+          <ul><li>Понимание ситуации и её причин</li><li>Приоритетные задачи и конкретные решения</li><li>Пошаговый план самостоятельной реализации</li><li>Понимание, что делать сначала, а что может подождать</li></ul>
+          <p class="service-emphasis">Вы уходите не просто с новыми мыслями, а с планом действий.</p>
+        </div>
+      </div>
+      <div class="service">
+        <div class="service-number">02</div>
+        <div class="service-main">
+          <div class="service-heading"><h3>СОПРОВОЖДЕНИЕ ДО РЕЗУЛЬТАТА</h3><span class="price">ПО ЗАПРОСУ</span></div>
+          <p class="service-lead">Не просто найти решение. Пройти весь путь и реализовать его.</p>
+          <p>Для тех, кому недостаточно получить рекомендации и самостоятельно разбираться с их воплощением. Я становлюсь вашим партнёром на пути к согласованной цели: помогаю принимать решения, выстраивать последовательность действий, преодолевать препятствия, корректировать стратегию и сохранять фокус.</p>
+          <ul><li>Индивидуальная стратегия и план реализации</li><li>Регулярная работа над задачами и результатами</li><li>Корректировка действий по ходу движения</li><li>Поддержка в рамках согласованной цели и объёма работы</li></ul>
+          <p class="service-emphasis">СОС-разбор — в подарок.</p>
+        </div>
+      </div>
+      <div class="service">
+        <div class="service-number">03</div>
+        <div class="service-main">
+          <div class="service-heading"><h3>РЕШЕНИЯ ДЛЯ БИЗНЕСА</h3><span class="price">ИНДИВИДУАЛЬНО</span></div>
+          <p class="service-lead">Люди — главный ресурс изменений.</p>
+          <p>Помогаю компаниям решать задачи развития бизнеса через обучение, развитие персонала, управленческие инструменты и командную работу.</p>
+          <div class="tools-grid">
+            <div><b>Обучение и тренинги</b><span>Продажи, сервис, коммуникации, управление и развитие компетенций.</span></div>
+            <div><b>Стратегические сессии</b><span>Поиск решений, постановка целей, стратегия и планы развития.</span></div>
+            <div><b>Модерация и фасилитация</b><span>Эффективная работа с группами, командами и руководителями.</span></div>
+            <div><b>Деловые и трансформационные игры</b><span>Моделирование ситуаций, развитие навыков и командное взаимодействие.</span></div>
+            <div><b>Геймификация процессов</b><span>Игровые механики для вовлечения, мотивации и эффективности.</span></div>
+            <div><b>Коучинг и развитие команд</b><span>Потенциал, управленческие навыки, коммуникация и ответственность.</span></div>
+          </div>
+          <p class="service-emphasis">Не предлагаю шаблонные решения. Создаю инструменты под конкретную ситуацию и нужный результат.</p>
+        </div>
+      </div>
+    </section>
 
-		<section class="archive section-pad" id="archive">
-			<div class="section-kicker"><span>03 — АРХИВ ПРАКТИКИ</span><span>ОБУЧЕНИЕ · ЛЮДИ · РЕЗУЛЬТАТЫ</span></div>
-			<div class="archive-heading"><h2>РАБОТА<br><em>В ЖИВОМ ДВИЖЕНИИ.</em></h2><p>За цифрами — люди, команды, аудитории и реальные рабочие процессы. Несколько кадров из моей практики.</p></div>
-			<div class="archive-grid">
-				<figure class="archive-wide"><img src="/images/training-01.webp" alt="Елена с группой участников обучения"><figcaption><span>01 / КОМАНДА</span><span>Работа с группой</span></figcaption></figure>
-				<figure><img src="/images/training-02.webp" alt="Практическая работа с группой в аудитории"><figcaption><span>02 / ПРАКТИКА</span><span>Групповая работа</span></figcaption></figure>
-				<figure><img src="/images/training-03.webp" alt="Елена с участниками обучающей программы"><figcaption><span>03 / РАЗВИТИЕ</span><span>Обучение и развитие</span></figcaption></figure>
-				<figure class="archive-wide"><img src="/images/training-04.webp" alt="Участники тренинга в учебной аудитории"><figcaption><span>04 / ВЗАИМОДЕЙСТВИЕ</span><span>Обсуждение и обмен опытом</span></figcaption></figure>
-			</div>
-			<div class="archive-foot"><span>АРХИВ · 2017</span><span>ЛЮДИ — ГЛАВНЫЙ ДВИГАТЕЛЬ ИЗМЕНЕНИЙ</span><span>03 / 09</span></div>
-		</section>
+    <section class="stories section">
+      <div class="section-top"><span>05 / ПОДТВЕРЖДЕНИЯ</span><span>ИСТОРИИ УСПЕХА. РЕАЛЬНЫЕ ЛЮДИ. РЕАЛЬНЫЕ РЕЗУЛЬТАТЫ.</span></div>
+      <p class="stories-intro">За каждым результатом стоит человек, его задача, принятые решения и проделанная работа. Здесь будут реальные истории людей и компаний, которым удалось изменить ситуацию, преодолеть ограничения и прийти к новым результатам.</p>
+      <div class="story-grid">
+        <article class="story-card"><div class="story-photo" aria-label="Место для фотографии клиента"><span>ФОТО КЛИЕНТА</span></div><div class="story-content"><span class="eyebrow">ЛИЧНЫЕ ИЗМЕНЕНИЯ</span><h3>ИМЯ / КОНТЕКСТ</h3><p>С чем человек обратился, что делали вместе и к какому результату пришли.</p><blockquote>«Место для короткой цитаты из настоящего отзыва»</blockquote><a href="#contacts">ЧИТАТЬ ОРИГИНАЛ ОТЗЫВА ↗</a></div></article>
+        <article class="story-card"><div class="story-photo" aria-label="Место для фотографии клиента"><span>ФОТО КЛИЕНТА</span></div><div class="story-content"><span class="eyebrow">КАРЬЕРА И РАЗВИТИЕ</span><h3>ИМЯ / КОНТЕКСТ</h3><p>С чем человек обратился, что делали вместе и к какому результату пришли.</p><blockquote>«Место для короткой цитаты из настоящего отзыва»</blockquote><a href="#contacts">ЧИТАТЬ ОРИГИНАЛ ОТЗЫВА ↗</a></div></article>
+        <article class="story-card"><div class="story-photo" aria-label="Место для фотографии клиента"><span>ФОТО КЛИЕНТА</span></div><div class="story-content"><span class="eyebrow">БИЗНЕС И УПРАВЛЕНИЕ</span><h3>КОМПАНИЯ / ПРОЕКТ</h3><p>Задача бизнеса, выбранные решения и подтверждённый результат.</p><blockquote>«Место для короткой цитаты из настоящего отзыва»</blockquote><a href="#contacts">ЧИТАТЬ ОРИГИНАЛ ОТЗЫВА ↗</a></div></article>
+        <article class="story-card"><div class="story-photo" aria-label="Место для фотографии клиента"><span>ФОТО КЛИЕНТА</span></div><div class="story-content"><span class="eyebrow">ОБУЧЕНИЕ И КОМАНДЫ</span><h3>КОМАНДА / ПРОЕКТ</h3><p>Запрос, формат работы, изменения в навыках и командных результатах.</p><blockquote>«Место для короткой цитаты из настоящего отзыва»</blockquote><a href="#contacts">СМОТРЕТЬ ОРИГИНАЛ ↗</a></div></article>
+      </div>
+    </section>
 
-		<section class="directions section-pad" id="directions">
-			<div class="section-kicker"><span>03 — НАПРАВЛЕНИЯ</span><span>С ЧЕМ Я ПОМОГАЮ</span></div>
-			<h2>ГДЕ ВЫ СЕЙЧАС<br><em>ЗАСТРЯЛИ?</em></h2>
-			<div class="direction-grid">
-				<article class="direction-card personal"><p class="eyebrow">01 / ЛИЧНОЕ</p><h3>ЛИЧНЫЕ И<br>ПРОФЕССИОНАЛЬНЫЕ<br>ИЗМЕНЕНИЯ</h3><ul><li>Рост дохода и карьеры</li><li>Смена профессии или запуск нового дела</li><li>Самореализация и развитие потенциала</li><li>Уверенность и принятие решений</li><li>Выход из застоя и поиск новых ориентиров</li><li>Переход от планов к действиям</li></ul></article>
-				<article class="direction-card business"><p class="eyebrow">02 / БИЗНЕС</p><h3>ПРЕДПРИНИМАТЕЛЬСТВО<br>И УПРАВЛЕНИЕ</h3><ul><li>Рост выручки и прибыльности</li><li>Продажи и коммерческая эффективность</li><li>Управление и операционные процессы</li><li>HR, подбор и развитие персонала</li><li>Команды и руководители</li><li>Масштабирование и организационные изменения</li></ul></article>
-			</div>
-		</section>
+    <section class="final-cta section">
+      <p class="eyebrow">06 / СЛЕДУЮЩИЙ ШАГ</p>
+      <h2>ОТ СЛОВ —<br><em>К ДЕЙСТВИЯМ.</em></h2>
+      <p>Можно ещё долго думать, анализировать, сомневаться и откладывать. А можно начать менять ситуацию уже сейчас.</p>
+      <p>Необязательно иметь готовый план или точно знать, что делать. Достаточно желания разобраться и готовности двигаться вперёд.</p>
+      <p>Я помогу увидеть возможности, найти решение и превратить намерения в конкретные шаги.</p>
+      <a class="button button-light" href="#contacts">ОБСУДИТЬ МОЮ ЗАДАЧУ <span>↗</span></a>
+    </section>
 
-		<section class="approach section-pad">
-			<div class="section-kicker"><span>04 — ПОДХОД</span><span>КАК Я РАБОТАЮ</span></div>
-			<h2>ОТ ХАОСА К ЯСНОСТИ.<br><em>ОТ НАМЕРЕНИЙ К ДЕЙСТВИЯМ.</em></h2>
-			<div class="steps">
-				<div><b>01</b><h3>Диагностика</h3><p>Разбираемся, что происходит на самом деле и где находится корень проблемы.</p></div>
-				<div><b>02</b><h3>Стратегия</h3><p>Определяем желаемый результат, возможности и маршрут движения.</p></div>
-				<div><b>03</b><h3>Инструменты</h3><p>Подбираем решения под конкретную ситуацию, а не универсальные рецепты.</p></div>
-				<div><b>04</b><h3>Действия</h3><p>Переводим решения в конкретные шаги и внедряем их в жизнь или работу.</p></div>
-				<div><b>05</b><h3>Результат</h3><p>Оцениваем изменения, фиксируем прогресс и определяем следующие шаги.</p></div>
-			</div>
-		</section>
-
-		<section class="services section-pad" id="services">
-			<div class="section-kicker"><span>05 — ФОРМАТЫ</span><span>УСЛУГИ</span></div>
-			<h2>ВЫБИРАЕМ ФОРМАТ<br><em>ПОД ВАШУ ЗАДАЧУ.</em></h2>
-			<div class="service-list">
-				<article><span>01</span><div><h3>Индивидуальный консалтинг</h3><p>Личные и профессиональные задачи, карьерные изменения, развитие, принятие решений и сопровождение перемен.</p></div><a href="#contacts">↗</a></article>
-				<article><span>02</span><div><h3>Бизнес-консалтинг</h3><p>Диагностика бизнеса, продажи, управление, операционные процессы, HR и повышение эффективности.</p></div><a href="#contacts">↗</a></article>
-				<article><span>03</span><div><h3>Обучение и развитие</h3><p>Авторские программы, бизнес-тренинги, практикумы, развитие руководителей и команд.</p></div><a href="#contacts">↗</a></article>
-			</div>
-		</section>
-
-		<section class="cases section-pad" id="cases">
-			<div class="section-kicker"><span>06 — ПРАКТИКА</span><span>РЕЗУЛЬТАТЫ И КЕЙСЫ</span></div>
-			<div class="cases-heading"><h2>НЕ ОБЕЩАНИЯ.<br><em>РЕАЛЬНЫЕ ИСТОРИИ.</em></h2><p>Задача → решения → результат. В кейсах будут реальные проекты, скриншоты подтверждений, отзывы клиентов, аудио и видео.</p></div>
-			<div class="case-placeholder"><span>ПОРТФОЛИО ПОПОЛНЯЕТСЯ</span><p>Здесь появятся кейсы по продажам, HR, обучению, управлению, предпринимательству и личным изменениям.</p></div>
-		</section>
-
-		<section class="contact section-pad" id="contacts">
-			<div class="section-kicker"><span>07 — СЛЕДУЮЩИЙ ШАГ</span><span>КОНТАКТЫ</span></div>
-			<h2>ЕСТЬ ЗАДАЧА,<br>КОТОРУЮ ПОРА<br><em>РЕШИТЬ?</em></h2>
-			<div class="contact-bottom"><p>Расскажите, что происходит и какого результата вы хотите достичь. Обсудим, чем я могу быть полезна.</p><a class="contact-button" href="mailto:hello@elenashout.ru">ОБСУДИТЬ СВОЮ ЗАДАЧУ ↗</a></div>
-		</section>
-	</main>
-	<footer class="footer"><a class="wordmark" href="#top">ЕЛЕНА ШАУТ</a><span>КОНСАЛТИНГ · ЛЮДИ · БИЗНЕС · РАЗВИТИЕ</span><div><a href="/privacy/">Политика конфиденциальности</a><a href="/offer/">Публичная оферта</a><a href="#contacts">Контакты</a></div><small>© {new Date().getFullYear()} Елена Шаут. Все права защищены.</small></footer>
+    <section class="contacts section" id="contacts">
+      <div class="section-top"><span>07 / КОНТАКТЫ</span><span>СВЯЗАТЬСЯ СО МНОЙ</span></div>
+      <h2>ДАВАЙТЕ НАЧНЁМ<br><em>С ВАШЕЙ ЗАДАЧИ.</em></h2>
+      <p>Есть задача, идея или ситуация, которую хотите изменить? Напишите мне удобным способом — обсудим ваш запрос и определим, с чего лучше начать.</p>
+      <div class="contact-grid">
+        <a class="contact-link" href="mailto:hello@elenashout.ru"><span>EMAIL</span><b>hello@elenashout.ru ↗</b></a>
+        <div class="qr-slot"><span>QR-КОД МЕССЕНДЖЕРА</span><small>СЮДА ДОБАВИМ ИЗОБРАЖЕНИЕ И ССЫЛКУ</small></div>
+        <div class="qr-slot"><span>QR-КОД МЕССЕНДЖЕРА</span><small>СЮДА ДОБАВИМ ИЗОБРАЖЕНИЕ И ССЫЛКУ</small></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <a class="brand" href="#top">ЕЛЕНА ШАУТ</a>
+    <span>ЛЮДИ · РАЗВИТИЕ · РЕЗУЛЬТАТ</span>
+    <nav><a href="/offer/">Публичная оферта</a><a href="/privacy/">Политика конфиденциальности</a><a href="/personal-data/">Обработка персональных данных</a><a href="/requisites/">Реквизиты</a></nav>
+    <small>© {new Date().getFullYear()} Елена Шаут. Все права защищены.</small>
+  </footer>
 </LocalePage>
 
 <style>
-	:global(*){box-sizing:border-box}
-	:global(html){scroll-behavior:smooth}
-	@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-	:global(body){margin:0;background:#f0efec;color:#171717;font-family:'Manrope',Arial,sans-serif;font-feature-settings:"ss01" on}
-	:global(a){color:inherit;text-decoration:none}
-	.hero{min-height:850px;height:100svh;max-height:1100px;background:#171717;color:#fff;position:relative;overflow:hidden;padding:0 clamp(22px,5vw,84px)}
-	.hero-image{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.04) 38%,rgba(0,0,0,.56) 57%,rgba(0,0,0,.94) 100%),linear-gradient(0deg,rgba(0,0,0,.48),transparent 38%),url('/images/elena-hero.webp') center 35%/cover no-repeat;opacity:.98}
-	.site-header{height:94px;position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff55;gap:24px}
-	.wordmark{font-size:15px;font-weight:800;letter-spacing:.08em;white-space:nowrap}.wordmark span{font-size:10px;font-weight:400;color:#bbb}
-	.site-header nav{display:flex;gap:clamp(14px,2.2vw,34px);font-size:11px;text-transform:uppercase;letter-spacing:.08em}.site-header nav a,.header-cta{transition:opacity .2s}.site-header nav a:hover,.header-cta:hover{opacity:.6}
-	.header-cta{font-size:11px;text-transform:uppercase;letter-spacing:.08em;border:1px solid #ffffff88;padding:13px 16px}.header-cta span{margin-left:12px}
-	.hero-content{position:relative;z-index:1;width:min(44%,590px);margin-left:auto;margin-right:1.5%;margin-top:clamp(90px,13vh,160px)}
-	.eyebrow{font-size:10px;letter-spacing:.17em;text-transform:uppercase;color:#777}.eyebrow.light{color:#ddd}
-	h1,h2,h3,p{margin-top:0}h1{font-size:clamp(46px,5vw,74px);line-height:1.02;letter-spacing:-.045em;font-weight:800;margin:28px 0 30px}h1 span{color:#aaa}h1 em,h2 em{font-style:normal;color:#888}
-	.hero-bottom{display:flex;align-items:flex-start;flex-direction:column;gap:28px;max-width:520px}.hero-bottom p{max-width:490px;font-size:15px;line-height:1.55;color:#ddd;margin:0}.hero-button{display:inline-flex;align-items:center;gap:28px;border:1px solid #ffffffbb;padding:15px 20px;font-size:11px;letter-spacing:.13em;color:#fff;transition:background .2s,color .2s}.hero-button:hover{background:#fff;color:#171717}.hero-button span{font-size:16px}
-	.hero-index{position:absolute;bottom:30px;right:clamp(22px,5vw,84px);font-size:10px;letter-spacing:.15em;color:#bbb}
-	.section-pad{padding:110px clamp(22px,8vw,130px)}.section-kicker{display:flex;justify-content:space-between;border-bottom:1px solid #aaa;padding-bottom:15px;margin-bottom:58px;font-size:10px;letter-spacing:.14em;color:#777}
-	h2{font-size:clamp(38px,6.2vw,88px);line-height:1.02;letter-spacing:-.045em;font-weight:800;margin-bottom:55px}
-	.numbers{background:#eeede9}.number-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #bbb;border-left:1px solid #bbb}.number-card{min-height:190px;padding:27px;border-right:1px solid #bbb;border-bottom:1px solid #bbb}.number-card strong{font-family:'Space Grotesk','Manrope',sans-serif;font-size:clamp(42px,5.2vw,72px);font-weight:600;letter-spacing:-.045em;line-height:1}.number-card strong span{font-size:.48em;font-weight:600;letter-spacing:-.02em}.number-card p{font-size:13px;color:#666;margin:17px 0 0;max-width:180px;line-height:1.4}.numbers-note{font-size:13px;color:#555;max-width:700px;line-height:1.6;margin:28px 0 0}
-	.about{background:#171717;color:#f5f4f0}.about .section-kicker{border-color:#555;color:#aaa}.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:8vw}.about h2{margin-bottom:0}.about-copy{padding-top:35px;color:#bbb;font-size:14px;line-height:1.75}.about-copy .lead{font-size:20px;line-height:1.45;color:#fff}.text-link{display:inline-block;color:#fff;border-bottom:1px solid #888;padding:12px 0;margin-top:20px;font-size:12px;text-transform:uppercase;letter-spacing:.08em}.text-link span{margin-left:25px}.expertise-tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:80px}.expertise-tags span{border:1px solid #555;padding:12px 15px;font-size:10px;letter-spacing:.1em;color:#ddd}
-
-	.archive{background:#171717;color:#f5f4f0;position:relative;overflow:hidden}
-	.archive .section-kicker{border-color:#555;color:#aaa}
-	.archive-heading{display:grid;grid-template-columns:1fr .48fr;gap:7vw;align-items:end;margin-bottom:55px}
-	.archive-heading h2{font-family:'Space Grotesk','Manrope',sans-serif;font-weight:600;margin:0}
-	.archive-heading p{font-size:14px;line-height:1.7;color:#aaa;margin:0 0 8px;max-width:390px}
-	.archive-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px;align-items:start}
-	.archive-grid figure{grid-column:span 5;margin:0;min-width:0}
-	.archive-grid figure.archive-wide{grid-column:span 7}
-	.archive-grid figure:nth-child(2){margin-top:85px}
-	.archive-grid figure:nth-child(3){margin-top:-55px}
-	.archive-grid img{display:block;width:100%;aspect-ratio:1.42;object-fit:cover;filter:grayscale(1) contrast(1.08);transition:filter .35s,transform .5s}
-	.archive-grid figure:hover img{filter:grayscale(.45) contrast(1.05);transform:scale(1.012)}
-	.archive-grid figcaption{display:flex;justify-content:space-between;gap:12px;padding-top:12px;border-top:1px solid #555;margin-top:10px;font-size:10px;letter-spacing:.1em;color:#aaa;text-transform:uppercase}
-	.archive-grid figcaption span:last-child{color:#eee;text-align:right;letter-spacing:.04em}
-	.archive-foot{display:flex;justify-content:space-between;gap:16px;margin-top:65px;padding-top:15px;border-top:1px solid #555;font-size:9px;letter-spacing:.14em;color:#888}
-
-	.directions{background:#f0efec}.direction-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.direction-card{padding:clamp(25px,4vw,55px);min-height:470px}.personal{background:#deddd8}.business{background:#202020;color:#fff}.direction-card h3{font-size:clamp(25px,3vw,42px);line-height:1.05;letter-spacing:-.05em;margin:40px 0 35px}.direction-card ul{list-style:none;padding:0;margin:0}.direction-card li{font-size:14px;padding:11px 0;border-top:1px solid #999;line-height:1.4}.business li{border-color:#555}.business .eyebrow{color:#aaa}
-	.approach{background:#d9d8d3}.steps{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #aaa}.steps>div{padding:22px 18px 0 0;border-right:1px solid #aaa;margin-right:18px}.steps b{font-size:12px;color:#888}.steps h3{font-size:19px;margin:48px 0 14px;letter-spacing:-.04em}.steps p{font-size:12px;line-height:1.6;color:#555;max-width:190px}
-	.services{background:#f0efec}.service-list{border-top:1px solid #aaa}.service-list article{display:grid;grid-template-columns:70px 1fr 40px;gap:20px;padding:30px 0;border-bottom:1px solid #aaa;align-items:start}.service-list article>span{font-size:11px;color:#888;padding-top:7px}.service-list h3{font-size:clamp(21px,2.5vw,32px);letter-spacing:-.04em;margin:0 0 10px}.service-list p{font-size:14px;color:#666;line-height:1.6;max-width:650px;margin:0}.service-list article>a{font-size:25px}
-	.cases{background:#202020;color:#fff}.cases .section-kicker{border-color:#555;color:#aaa}.cases-heading{display:grid;grid-template-columns:1fr .45fr;gap:7vw;align-items:end}.cases-heading h2{margin-bottom:45px}.cases-heading p{font-size:14px;line-height:1.65;color:#bbb;margin-bottom:48px}.case-placeholder{border:1px solid #666;padding:35px;display:flex;justify-content:space-between;gap:30px;align-items:center;color:#bbb;font-size:12px}.case-placeholder span{color:#fff;font-size:10px;letter-spacing:.15em}.case-placeholder p{margin:0;max-width:520px;line-height:1.5}
-	.contact{background:#d9d8d3}.contact h2{font-size:clamp(55px,9vw,130px)}.contact-bottom{display:flex;justify-content:space-between;align-items:end;gap:30px}.contact-bottom p{font-size:15px;line-height:1.6;max-width:420px;color:#555;margin:0}.contact-button{background:#171717;color:#fff;padding:19px 24px;font-size:11px;letter-spacing:.1em;white-space:nowrap}
-	.footer{background:#171717;color:#fff;padding:35px clamp(22px,5vw,84px);display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}.footer>span{font-size:10px;letter-spacing:.12em;color:#aaa}.footer div{display:flex;gap:22px;flex-wrap:wrap;font-size:11px;color:#bbb}.footer small{font-size:10px;color:#777;text-align:right}
-	@media(max-width:800px){.hero{min-height:760px;height:auto;padding-bottom:70px}.hero-image{background-position:30% top;background-size:auto 690px;background-repeat:no-repeat;background-color:#171717;background-image:linear-gradient(0deg,#171717 5%,rgba(0,0,0,.94) 30%,rgba(0,0,0,.08) 72%),url('/images/elena-hero.webp')}.site-header{height:75px}.site-header nav{display:none}.header-cta{padding:10px;font-size:9px}.hero-content{width:100%;margin:330px 0 0;max-width:560px}h1{font-size:clamp(42px,10vw,72px)}.section-pad{padding-top:75px;padding-bottom:75px}.section-kicker{margin-bottom:38px}.number-grid{grid-template-columns:repeat(2,1fr)}.number-card{min-height:150px;padding:18px}.about-grid,.cases-heading,.archive-heading{grid-template-columns:1fr;gap:25px}.about-copy{padding-top:0}.expertise-tags{margin-top:45px}.archive-grid{grid-template-columns:1fr 1fr;gap:22px}.archive-grid figure,.archive-grid figure.archive-wide{grid-column:span 1;margin:0}.archive-grid figure:nth-child(2),.archive-grid figure:nth-child(3){margin:0}.archive-foot{margin-top:40px}.direction-grid{grid-template-columns:1fr}.direction-card{min-height:auto}.steps{grid-template-columns:1fr 1fr;row-gap:30px}.steps>div{min-height:150px}.steps h3{margin-top:25px}.case-placeholder{display:block}.case-placeholder p{margin-top:18px}.contact-bottom{align-items:start;flex-direction:column}.footer{grid-template-columns:1fr}.footer small{text-align:left}}
-	@media(max-width:420px){.archive-grid{grid-template-columns:1fr}.archive-grid figure,.archive-grid figure.archive-wide{grid-column:span 1}.archive-grid img{aspect-ratio:1.25}.archive-grid figcaption{font-size:9px}.archive-foot{font-size:8px;flex-wrap:wrap}.wordmark{font-size:12px}.wordmark span{display:none}.hero-content{margin-top:110px}.hero-bottom p{font-size:13px;max-width:260px}.round-link{width:44px;height:44px;flex-shrink:0}.number-card strong{font-size:42px}.number-card{padding:15px}.number-card p{font-size:11px}.service-list article{grid-template-columns:35px 1fr 25px;gap:10px}.steps{grid-template-columns:1fr}.steps>div{min-height:0;padding-bottom:15px}.contact-button{white-space:normal;line-height:1.5}}
+  @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+  :global(*){box-sizing:border-box}
+  :global(html){scroll-behavior:smooth;scroll-padding-top:20px}
+  :global(body){margin:0;background:#eeede9;color:#171717;font-family:'Manrope',Arial,sans-serif}
+  :global(a){color:inherit;text-decoration:none}
+  .hero{min-height:820px;height:100svh;max-height:1100px;position:relative;overflow:hidden;background:#171717;color:#fff;padding:0 clamp(22px,5vw,84px)}
+  .hero-photo{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.03) 0%,rgba(0,0,0,.05) 34%,rgba(0,0,0,.55) 54%,rgba(0,0,0,.9) 100%),linear-gradient(0deg,rgba(0,0,0,.3),transparent 40%),url('/images/elena-hero.webp') center 35%/cover no-repeat}
+  .header{height:88px;position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff55}
+  .brand{font-size:14px;font-weight:800;letter-spacing:.11em}
+  .header nav{display:flex;gap:clamp(18px,3vw,44px);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+  .header nav a{transition:opacity .2s}.header nav a:hover{opacity:.55}
+  .hero-content{position:relative;z-index:1;width:min(49%,640px);margin:clamp(95px,14vh,165px) 0 0 auto}
+  .eyebrow{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:#888}
+  .hero .eyebrow{color:#ddd}
+  h1,h2,h3,p{margin-top:0}
+  h1,h2{font-family:'Space Grotesk','Manrope',sans-serif;font-weight:600;letter-spacing:-.055em}
+  h1{font-size:clamp(45px,5.3vw,78px);line-height:.99;margin:25px 0 28px}
+  h1 span{color:#aaa}h1 em,h2 em{font-style:normal;color:#888}
+  .hero-intro{font-size:14px;line-height:1.7;color:#ddd;max-width:470px;margin-bottom:28px}
+  .button{display:inline-flex;align-items:center;gap:35px;padding:17px 20px;font-size:10px;letter-spacing:.13em;border:1px solid #777;transition:background .2s,color .2s}
+  .button span{font-size:17px}.button-light{color:#fff;border-color:#aaa}.button-light:hover{background:#fff;color:#171717}
+  .hero-index{position:absolute;bottom:28px;right:clamp(22px,5vw,84px);font-size:9px;letter-spacing:.16em;color:#bbb}
+  .section{padding:105px clamp(22px,8vw,130px)}
+  .section-top{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid #aaa;padding-bottom:14px;margin-bottom:55px;font-size:9px;letter-spacing:.15em;color:#777}
+  .metrics{background:#eeede9}
+  .metric-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #bbb;border-left:1px solid #bbb}
+  .metric{min-height:175px;padding:25px;border-right:1px solid #bbb;border-bottom:1px solid #bbb}
+  .metric strong{font:600 clamp(35px,4.7vw,65px)/1 'Space Grotesk',sans-serif;letter-spacing:-.06em;white-space:nowrap}
+  .metric strong span{font-size:.52em}.metric p{font-size:12px;line-height:1.5;color:#666;max-width:210px;margin:17px 0 0}
+  .metric-large{min-height:205px}.metric-large strong{font-size:clamp(44px,6.2vw,86px)}
+  .metrics-note{font-size:12px;line-height:1.7;color:#666;max-width:760px;margin:25px 0 0}
+  .dark{background:#191919;color:#f2f1ed}.dark .section-top{border-color:#555;color:#aaa}
+  .about-layout{display:grid;grid-template-columns:1fr .9fr;gap:8vw}
+  h2{font-size:clamp(42px,6.6vw,88px);line-height:.99;margin-bottom:40px}
+  .about-copy{font-size:13px;line-height:1.8;color:#bbb}.about-copy .lead{font-size:18px;line-height:1.55;color:#f5f4f0}
+  .manifesto{font-size:clamp(19px,2.4vw,28px);line-height:1.35;color:#fff;margin-top:35px}
+  .portrait-slot{margin-top:45px;aspect-ratio:4/3;background:#252525;border:1px solid #555;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;color:#777;letter-spacing:.14em;font-size:10px}
+  .portrait-slot small,.qr-slot small{font-size:8px;color:#777}
+  .challenges{background:#e5e4df}
+  .challenge-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #aaa;border-left:1px solid #aaa}
+  .challenge{padding:28px 30px 35px;border-right:1px solid #aaa;border-bottom:1px solid #aaa}
+  .challenge .index{font-size:10px;color:#888}
+  .challenge h3{font:600 clamp(22px,2.6vw,34px)/1.08 'Space Grotesk',sans-serif;letter-spacing:-.04em;margin:28px 0}
+  .challenge ul,.service ul{list-style:none;padding:0;margin:0}
+  .challenge li{font-size:12px;line-height:1.55;padding:10px 0;border-top:1px solid #c1c0bb;color:#454545}
+  .challenge-close{padding:75px 0 0;display:grid;grid-template-columns:.8fr 1fr;gap:20px 8vw;align-items:start}
+  .challenge-close h3{font:600 clamp(30px,4vw,52px)/1 'Space Grotesk',sans-serif;letter-spacing:-.05em;margin:0}
+  .challenge-close p{font-size:13px;line-height:1.7;color:#555;margin:0;max-width:600px}
+  .challenge-close strong{grid-column:2;font-size:11px;letter-spacing:.09em}
+  .service{display:grid;grid-template-columns:75px 1fr;gap:20px;padding:38px 0;border-top:1px solid #555}
+  .service-number{font:500 13px 'Space Grotesk',sans-serif;color:#888;padding-top:12px}
+  .service-heading{display:flex;justify-content:space-between;gap:20px;align-items:start}
+  .service h3{font:600 clamp(25px,3.3vw,43px)/1.05 'Space Grotesk',sans-serif;letter-spacing:-.045em;margin:0 0 22px}
+  .price{font-size:10px;letter-spacing:.12em;color:#ccc;white-space:nowrap;padding-top:8px}
+  .service-main>p{max-width:780px;font-size:13px;line-height:1.75;color:#bbb}
+  .service-main .service-lead{font-size:17px;color:#fff}
+  .service ul{display:grid;grid-template-columns:1fr 1fr;gap:0 35px;margin:25px 0}
+  .service li{font-size:12px;line-height:1.5;padding:11px 0;border-top:1px solid #444;color:#ddd}
+  .service-main .service-emphasis{font-size:14px;color:#fff;margin-top:25px}
+  .tools-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 35px;margin:30px 0}
+  .tools-grid div{border-top:1px solid #444;padding-top:13px;display:flex;flex-direction:column;gap:7px}
+  .tools-grid b{font-size:12px;color:#fff}.tools-grid span{font-size:11px;line-height:1.6;color:#aaa}
+  .stories{background:#eeede9}
+  .stories-intro{font-size:17px;line-height:1.65;max-width:720px;margin:0 0 45px}
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px 22px}
+  .story-card{display:grid;grid-template-columns:.85fr 1fr;gap:22px;align-items:start}
+  .story-photo{aspect-ratio:3/4;background:#deddd8;border:1px solid #c4c3bd;display:flex;align-items:center;justify-content:center;color:#999;font-size:9px;letter-spacing:.12em;text-align:center;padding:12px}
+  .story-content .eyebrow{display:block;margin:5px 0 15px}
+  .story-content h3{font:600 19px 'Space Grotesk',sans-serif;letter-spacing:-.03em;margin:0 0 12px}
+  .story-content p{font-size:11px;line-height:1.6;color:#666}
+  blockquote{font-size:13px;line-height:1.55;margin:20px 0;color:#333}
+  .story-content a{font-size:9px;letter-spacing:.1em;border-bottom:1px solid #aaa;padding-bottom:7px}
+  .final-cta{background:#191919;color:#fff;min-height:690px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+  .final-cta h2{font-size:clamp(58px,10vw,138px);margin:30px 0}
+  .final-cta>p:not(.eyebrow){font-size:13px;line-height:1.7;color:#bbb;max-width:510px;margin-bottom:12px}
+  .final-cta .button{margin-top:22px}
+  .contacts{background:#deddd8}
+  .contacts h2{font-size:clamp(43px,7vw,95px)}
+  .contacts>p{font-size:14px;line-height:1.7;color:#555;max-width:550px}
+  .contact-grid{display:grid;grid-template-columns:1fr 180px 180px;gap:18px;margin-top:45px;align-items:stretch}
+  .contact-link,.qr-slot{min-height:160px;border:1px solid #aaa;padding:20px;display:flex;flex-direction:column;justify-content:space-between}
+  .contact-link span,.qr-slot span{font-size:9px;letter-spacing:.14em;color:#777}
+  .contact-link b{font-size:16px;font-weight:600}
+  .qr-slot{align-items:center;justify-content:center;text-align:center;gap:12px;background:#d7d6d1}
+  .footer{background:#191919;color:#fff;padding:32px clamp(22px,5vw,84px);display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+  .footer>span{font-size:9px;letter-spacing:.14em;color:#999}
+  .footer nav{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 25px;font-size:10px;color:#bbb}
+  .footer small{font-size:9px;color:#777;text-align:right}
+  @media(max-width:800px){
+    .hero{min-height:780px;height:auto;padding-bottom:65px}
+    .hero-photo{background-image:linear-gradient(0deg,#191919 5%,rgba(0,0,0,.9) 34%,rgba(0,0,0,.12) 76%),url('/images/elena-hero.webp');background-position:30% top;background-size:auto 690px;background-repeat:no-repeat;background-color:#191919}
+    .header{height:72px}.header nav{gap:15px;font-size:9px}.hero-content{width:100%;margin:330px 0 0;max-width:600px}
+    .section{padding-top:75px;padding-bottom:75px}.section-top{margin-bottom:38px;font-size:8px}
+    .metric-grid{grid-template-columns:1fr 1fr}.metric{min-height:145px;padding:18px}.metric-large{min-height:160px}
+    .about-layout{grid-template-columns:1fr;gap:35px}.portrait-slot{max-width:400px}
+    .challenge{padding:22px 18px}.challenge-close{grid-template-columns:1fr;gap:18px}.challenge-close strong{grid-column:1}
+    .service{grid-template-columns:40px 1fr}.service ul{grid-template-columns:1fr}
+    .story-grid{grid-template-columns:1fr}.story-card{grid-template-columns:.7fr 1fr}
+    .contact-grid{grid-template-columns:1fr 1fr}.contact-link{grid-column:1/-1;min-height:110px}
+    .footer{grid-template-columns:1fr}.footer small{text-align:left}
+  }
+  @media(max-width:480px){
+    .brand{font-size:12px}.header nav{gap:12px;font-size:8px}.hero-content{margin-top:285px}
+    h1{font-size:clamp(39px,10vw,54px)}.hero-intro{font-size:12px;max-width:330px}
+    .section-top{flex-direction:column;gap:7px}.metric strong{font-size:36px}.metric-large strong{font-size:43px}
+    .challenge-grid{grid-template-columns:1fr}.challenge h3{margin:18px 0}
+    .service{grid-template-columns:28px 1fr;gap:10px}.service-heading{display:block}.price{display:block;margin:-10px 0 20px}
+    .tools-grid{grid-template-columns:1fr}.story-card{grid-template-columns:.75fr 1fr;gap:14px}
+    .contact-grid{grid-template-columns:1fr 1fr}.qr-slot{min-height:130px;padding:12px;font-size:8px}
+    .final-cta{min-height:590px}
+  }
 </style>
