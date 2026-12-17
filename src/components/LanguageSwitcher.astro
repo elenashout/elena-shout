@@ -1,0 +1,23 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+
+const locales = [
+	{ code: 'ru', label: 'RU' },
+	{ code: 'en', label: 'EN' },
+];
+---
+
+<nav aria-label="Language">
+	{
+		locales.map(({ code, label }) => (
+			<a
+				href={getRelativeLocaleUrl(code)}
+				hreflang={code}
+				lang={code}
+				aria-current={Astro.currentLocale === code ? 'page' : undefined}
+			>
+				{label}
+			</a>
+		))
+	}
+</nav>
