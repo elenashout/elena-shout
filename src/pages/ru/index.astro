@@ -42,8 +42,8 @@ import LocalePage from '../../layouts/LocalePage.astro';
       <div class="about-layout">
         <div>
           <h2>Я ЗНАЮ ЭТО<br>НЕ ПО <em>УЧЕБНИКАМ.</em></h2>
-          <div class="portrait-slot" aria-label="Место для дополнительной фотографии Елены">
-            <span>ФОТО ЕЛЕНЫ</span><small>PHOTO / ABOUT</small>
+          <div class="portrait-frame">
+            <img src="/images/elena-about.webp" alt="Елена Шаут" loading="lazy">
           </div>
         </div>
         <div class="about-copy">
@@ -232,8 +232,9 @@ import LocalePage from '../../layouts/LocalePage.astro';
   h2{font-size:clamp(42px,6.6vw,88px);line-height:.99;margin-bottom:40px}
   .about-copy{font-size:13px;line-height:1.8;color:#bbb}.about-copy .lead{font-size:18px;line-height:1.55;color:#f5f4f0}
   .manifesto{font-size:clamp(19px,2.4vw,28px);line-height:1.35;color:#fff;margin-top:35px}
-  .portrait-slot{margin-top:45px;aspect-ratio:4/3;background:#252525;border:1px solid #555;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;color:#777;letter-spacing:.14em;font-size:10px}
-  .portrait-slot small,.qr-slot small{font-size:8px;color:#777}
+  .portrait-frame{margin-top:45px;aspect-ratio:4/3;overflow:hidden;border:1px solid #555;background:#252525}
+  .portrait-frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 35%}
+  .qr-slot small{font-size:8px;color:#777}
   .challenges{background:#e5e4df}
   .challenge-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #aaa;border-left:1px solid #aaa}
   .challenge{padding:28px 30px 35px;border-right:1px solid #aaa;border-bottom:1px solid #aaa}
@@ -290,7 +291,7 @@ import LocalePage from '../../layouts/LocalePage.astro';
     .header{height:72px}.header nav{gap:15px;font-size:9px}.hero-content{width:100%;margin:330px 0 0;max-width:600px}
     .section{padding-top:75px;padding-bottom:75px}.section-top{margin-bottom:38px;font-size:8px}
     .metric-grid{grid-template-columns:1fr 1fr}.metric{min-height:145px;padding:18px}.metric-large{min-height:160px}
-    .about-layout{grid-template-columns:1fr;gap:35px}.portrait-slot{max-width:400px}
+    .about-layout{grid-template-columns:1fr;gap:35px}.portrait-frame{max-width:400px}
     .challenge{padding:22px 18px}.challenge-close{grid-template-columns:1fr;gap:18px}.challenge-close strong{grid-column:1}
     .service{grid-template-columns:40px 1fr}.service ul{grid-template-columns:1fr}
     .story-grid{grid-template-columns:1fr}.story-card{grid-template-columns:.7fr 1fr}
